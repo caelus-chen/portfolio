@@ -18,14 +18,14 @@ One or two sentences: what you are studying, and what you are looking for next.
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Software:** Autodesk Fusion 360, Autodesk Inventor, AutoCAD
+- **Programming:** Python, Java
+- **Tools:** 3D Printing, Laser Cutting
 
 ---
 
