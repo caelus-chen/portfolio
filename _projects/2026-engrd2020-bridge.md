@@ -8,7 +8,7 @@ image: /assets/images/Bridge-trusses-types.png
 <br>
 **Handwritten calculations and process**
 
-![Process and Calculations page 1](/assets/images/Bridge-work-pg1.jpeg)
+![Process and Calculations page 1]({{ '/assets/images/Bridge-work-pg1.jpeg' | relative_url }})
 
 ![Process and Calculations page 2](/assets/images/Bridge-work-pg2.jpeg)
 
