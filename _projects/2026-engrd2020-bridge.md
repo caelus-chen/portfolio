@@ -10,7 +10,7 @@ image: /assets/images/Bridge-trusses-types.png
 
 ![Process and Calculations page 1]({{ '/assets/images/Bridge-work-pg1.jpeg' | relative_url }})
 
-![Process and Calculations page 2](/assets/images/Bridge-work-pg2.jpeg)
+![Process and Calculations page 2]({{ '/assets/images/Bridge-work-pg2.jpeg' | relative_url }})
 
 **Bridge Design Process**
 
